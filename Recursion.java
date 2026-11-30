@@ -1,15 +1,16 @@
-public class Recursion {
-  public static int sum(int k) {
-    if (k > 0) {
-      return k + sum(k - 1);
-    } else {
-      return 0;
-    }
+public class Recursion{
+  public static void main(String[] args){
+    int value = sum(5);
+    System.out.println("the added value: ");
+    System.out.println(value);
   }
 
-  public static void main(String[] args) {
-    int result = sum(10);
-    System.out.println(result);
+  public static int sum(int k){
+    if(k > 0){
+      return k + sum(k-1);
+    }else{
+      return 0;
+    }
   }
 }
 

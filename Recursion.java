@@ -1,8 +1,7 @@
 public class Recursion{
   public static void main(String[] args){
     int value = sum(5);
-    System.out.println("the added value: ");
-    System.out.println(value);
+    System.out.println("the added value: " +value);
   }
 
   public static int sum(int k){
